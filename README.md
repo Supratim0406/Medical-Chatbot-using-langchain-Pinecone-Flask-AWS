@@ -37,6 +37,12 @@ Generated Medical Answer
 
 ------------------------------------------------------------------------
 
+## 🎥 Demo
+
+[▶️ Watch Demo Video](https://github.com/user-attachments/assets/59d6ffdb-1bce-463e-8f3f-f9c52ab6f711)
+
+------------------------------------------------------------------------
+
 # 📂 Project Setup
 
 ## 1️⃣ Clone the Repository
